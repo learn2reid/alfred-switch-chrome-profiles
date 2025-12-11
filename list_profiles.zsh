@@ -9,8 +9,8 @@ if pgrep -xq -- "${SERVICE}"; then
         tell process "Google Chrome"
             get every menu bar
             tell menu bar 1
-                -- menu bar item 8 is "Profiles", use "8" to prevent language issue
-                title of menu item of menu 1 of menu bar item 8
+                -- menu bar item 8 is "Profiles", use "8" to prevent language issue - UPDATE 2025 its menu item 9
+                title of menu item of menu 1 of menu bar item 9
             end tell
         end tell
     end tell')

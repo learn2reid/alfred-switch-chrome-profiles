@@ -2,7 +2,7 @@
 export PATH=$TOOLS_PATH:$PATH
 [[ -d "${alfred_workflow_data}" ]] || mkdir "${alfred_workflow_data}"
 
-source check-jq.sh
+# source check-jq.sh
 
 source list_profiles.zsh
 
